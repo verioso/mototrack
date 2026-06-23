@@ -1,0 +1,63 @@
+export const LIGHT_THEME = {
+  background: '#FFFFFF',
+  surface: '#F4F6FB',
+  surfaceVariant: '#E8ECF4',
+  text: '#0D1117',
+  textSecondary: '#4A5568',
+  textTertiary: '#A0AEC0',
+  border: '#DDE3EE',
+  primary: '#2563EB',
+  primaryLight: '#3B82F6',
+  primaryDark: '#1D4ED8',
+  primaryGlow: 'rgba(37,99,235,0.18)',
+  success: '#10B981',
+  error: '#EF4444',
+  warning: '#F59E0B',
+  info: '#06B6D4',
+  divider: '#E8ECF4',
+};
+
+export const DARK_THEME = {
+  background: '#0D1117',
+  surface: '#161B27',
+  surfaceVariant: '#1E2535',
+  text: '#F0F4FF',
+  textSecondary: '#8B9EC7',
+  textTertiary: '#4A5568',
+  border: '#252D40',
+  primary: '#3B82F6',
+  primaryLight: '#60A5FA',
+  primaryDark: '#2563EB',
+  primaryGlow: 'rgba(59,130,246,0.22)',
+  success: '#10B981',
+  error: '#EF4444',
+  warning: '#F59E0B',
+  info: '#06B6D4',
+  divider: '#1E2535',
+};
+
+export const EXPENSE_CATEGORIES = [
+  { label: 'Fuel', value: 'Fuel', icon: '⛽' },
+  { label: 'Maintenance', value: 'Maintenance', icon: '🔧' },
+  { label: 'Repairs', value: 'Repairs', icon: '🛠️' },
+  { label: 'Insurance', value: 'Insurance', icon: '🛡️' },
+  { label: 'Registration', value: 'Registration', icon: '📋' },
+  { label: 'Accessories', value: 'Accessories', icon: '🧩' },
+  { label: 'Cleaning', value: 'Cleaning', icon: '🧼' },
+  { label: 'Parking', value: 'Parking', icon: '🅿️' },
+  { label: 'Toll', value: 'Toll', icon: '🛣️' },
+  { label: 'Other', value: 'Other', icon: '📌' },
+];
+
+export const CATEGORY_COLORS = {
+  'Fuel': '#FF6B6B',
+  'Maintenance': '#4ECDC4',
+  'Repairs': '#F7DC6F',
+  'Insurance': '#BB8FCE',
+  'Registration': '#85C1E2',
+  'Accessories': '#F8B88B',
+  'Cleaning': '#82E0AA',
+  'Parking': '#F1948A',
+  'Toll': '#AED6F1',
+  'Other': '#BDBDBD',
+};
